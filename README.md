@@ -1,5 +1,5 @@
 # TDS-Monitoring-and-Calibrate-in-Android-APP
-You can calibrate and monitoring de ppm measure of your TDS sensor. 
+You can calibrate and monitoring the ppm measure of your TDS sensor. 
 Programms needed: Arduino IDE, Android Studio and EclipseMosquitto (for MQTT server). 
 The app is created using de dart code and the android manifest xml through android studio.
 The firmware is already done, you just need to upload in your current controller.
